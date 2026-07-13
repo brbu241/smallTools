@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4ede0" />
+    <title>荒謬新創募資機</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header><p class="kicker">PITCH NOTHING · SERIES B OF ABSURDITY</p><h1>荒謬新創<br /><em>募資機</em></h1><p class="lead">把一個普通物品包裝成不必要、卻彷彿能改變世界的新創公司。</p></header>
+      <section class="console" aria-labelledby="console-title">
+        <div class="console-top"><span class="status-dot" aria-hidden="true"></span><h2 id="console-title">創業點子引擎</h2><span id="machine-status" aria-live="polite">系統待命中</span></div>
+        <form id="pitch-form" novalidate><label class="sr-only" for="item-input">輸入物品</label><input id="item-input" maxlength="32" autocomplete="off" placeholder="例如：雨傘、馬克杯、迴紋針" /><button id="pitch-button" type="submit">開始募資 <span aria-hidden="true">↗</span></button></form>
+        <p id="input-help">按 Enter，或直接開始一次不負責任的募資。</p><div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </section>
+      <section class="deck" aria-labelledby="deck-title"><div class="deck-head"><div><p class="kicker">LIVE PITCH DECK</p><h2 id="deck-title">等待下一個不必要的創業點子</h2></div><p class="valuation">估值<strong id="valuation">—</strong></p></div><div id="pitch-results" class="pitch-results" aria-live="polite" aria-busy="false"><div class="empty"><span>◎</span><p>輸入一個物品，<br />讓它收到不該有的投資。</p></div></div></section>
+      <footer><a href="../simple/">← 回到安靜產生器</a><button id="panic-mode" type="button">啟動 <b>FOMO</b> 模式</button><a href="../../../">小工具首頁</a></footer>
+    </main>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

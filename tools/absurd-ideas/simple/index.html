@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="替日常物品找到三個荒謬的新工作。" />
+    <title>荒謬點子產生器｜日常物品版</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="generator">
+      <header class="intro">
+        <p class="eyebrow">普通物品，非普通使命</p>
+        <h1>荒謬點子產生器</h1>
+        <p>輸入一個日常物品，替它找到三份意想不到的工作。</p>
+      </header>
+      <form id="idea-form" novalidate>
+        <label for="item-input">你手邊有什麼？</label>
+        <div class="input-row">
+          <input id="item-input" maxlength="40" autocomplete="off" placeholder="例如：雨傘、馬克杯、迴紋針" />
+          <button type="submit">產生荒謬點子</button>
+        </div>
+        <p id="input-message" role="alert" aria-live="polite"></p>
+      </form>
+      <section class="results" aria-labelledby="results-title">
+        <div class="results-heading"><h2 id="results-title">荒謬新用途</h2><span id="result-status" aria-live="polite"></span></div>
+        <ol id="idea-list" class="idea-list"><li class="placeholder">你的三個荒謬點子會出現在這裡。</li></ol>
+      </section>
+      <nav class="switcher"><a href="../pitch/">想看更瘋的募資版本 →</a><a href="../../../">回到小工具首頁</a></nav>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
