@@ -1,0 +1,55 @@
+.pitch-card {
+  padding-bottom: 72px;
+}
+
+.pitch-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 5px;
+}
+
+.card-actions .copy,
+.card-actions .blame,
+.card-actions .dislike {
+  position: static;
+  border: 1px solid var(--line);
+  background: var(--white);
+  padding: 5px 6px;
+  font-size: 11px;
+}
+
+.card-actions .copy:hover,
+.card-actions .blame:hover,
+.card-actions .dislike:hover {
+  background: var(--mint);
+}
+
+.card-actions .blame {
+  color: var(--pine);
+}
+
+.card-actions .dislike {
+  color: #8b2440;
+}
+
+.scapegoat {
+  margin-top: 12px !important;
+  border-left: 3px solid var(--pink);
+  padding: 6px 8px;
+  background: var(--white);
+  color: var(--pine);
+  font-size: 12px !important;
+  font-weight: 700;
+}
+
+.scapegoat[hidden] {
+  display: none;
+}
