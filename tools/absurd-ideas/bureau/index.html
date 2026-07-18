@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#121a2c" />
+    <title>外星用品誤用審查局</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="bureau-shell">
+      <header class="masthead">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> INTERGALACTIC MISUSE BUREAU · 0007</p>
+        <h1>外星用品誤用審查局</h1>
+        <p class="intro">我們不理解地球物品，但我們很有自信。</p>
+      </header>
+
+      <section class="scanner" aria-labelledby="scanner-title">
+        <div class="scanner-head">
+          <div>
+            <p class="section-tag">案件登錄站</p>
+            <h2 id="scanner-title">請交出一項地球器物</h2>
+          </div>
+          <output class="signal" id="signal" aria-live="polite">訊號待命</output>
+        </div>
+        <form id="idea-form" novalidate>
+          <label class="sr-only" for="object-input">地球物品名稱</label>
+          <input id="object-input" name="object" type="text" maxlength="32" autocomplete="off" placeholder="例如：雨傘、馬克杯、迴紋針" />
+          <button id="generate-button" type="submit"><span aria-hidden="true">◉</span> 啟動誤用掃描</button>
+        </form>
+        <p class="hint">按 Enter 也可啟動。掃描過程請勿餵食儀器。</p>
+        <div class="scanner-track" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </section>
+
+      <section class="case-area" aria-labelledby="results-title">
+        <div class="case-heading">
+          <div>
+            <p class="section-tag">誤用檔案</p>
+            <h2 id="results-title">等待地球樣本</h2>
+          </div>
+          <p class="absurdity">荒謬指數 <strong id="absurdity-score">--</strong><span>/ 99</span></p>
+        </div>
+        <div id="results" class="results" aria-live="polite" aria-busy="false">
+          <div class="empty-state"><span aria-hidden="true">⌁</span><p>尚未解密任何檔案。<br />輸入物品，讓星際行政誤會它。</p></div>
+        </div>
+      </section>
+
+      <footer><a href="../simple/">安靜產生器</a><button id="easter-egg" type="button" aria-label="啟動未知協定">機密協定：<b>不要按</b></button><a href="../../../">小工具首頁</a></footer>
+    </main>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
